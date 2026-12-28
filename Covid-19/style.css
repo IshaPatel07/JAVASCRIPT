@@ -1,0 +1,31 @@
+body {
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #891aff;
+    font-weight: bold;
+}
+
+table {
+    background-color: rgb(255, 255, 255);
+    text-align: center;
+}
+
+thead th {
+    white-space: nowrap;
+}
+
+tbody td {
+    vertical-align: middle;
+}
+
+input {
+    padding: 12px !important;
+}
+
+
+.table-hover tbody tr:hover {
+    background-color: #dbeafe;
+}
